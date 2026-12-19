@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bastión · Soluciones informáticas con foco en seguridad</title>
+  <meta name="description" content="Soluciones informáticas con la seguridad como base: páginas web, software a medida, soporte y protección para hogares, empresas y organismos públicos." />
+  <meta property="og:title" content="Bastión · Soluciones informáticas con foco en seguridad" />
+  <meta property="og:description" content="Web, software, soporte y seguridad de la información para hogares, empresas y organismos públicos." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f4f6f7" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="header" id="top">
+    <div class="wrap header__row">
+      <a class="brand" href="#top" aria-label="Bastión, ir al inicio">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">Bastión</span>
+        <span class="brand__tag">soluciones informáticas</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#hogar" data-branch-link="hogar">Hogar</a>
+        <a href="#empresa" data-branch-link="empresa">Empresa y Estado</a>
+        <a href="#metodo">Cómo trabajamos</a>
+        <a href="#contacto" class="btn btn--sm btn--primary">Contacto</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="dot"></span>Tecnología con la seguridad como base</p>
+          <h1>Construimos tu tecnología.<br />La dejamos <em>protegida</em>.</h1>
+          <p class="lead">Páginas web, software a medida, soporte y seguridad de la información para hogares, empresas y organismos públicos. Cada solución se entrega configurada de forma segura y con mantenimiento incluido en el plan.</p>
+          <div class="hero__ctas">
+            <a href="#contacto" class="btn btn--primary" data-contact data-branch="General" data-service="Consulta inicial">Pedir diagnóstico sin cargo</a>
+            <a href="#servicios" class="btn btn--ghost">Ver servicios</a>
+          </div>
+          <ul class="hero__quick" aria-label="Contacto rápido">
+            <li><a href="#" data-mail data-subject="Consulta desde la web">Escribir por correo</a></li>
+            <li class="js-wa" hidden><a href="#" data-wa data-text="Hola, quiero hacer una consulta.">WhatsApp</a></li>
+            <li><a href="https://www.linkedin.com/in/gmbigrevich/" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <aside class="panel" aria-label="Ejemplo de verificación de seguridad">
+          <div class="panel__head">
+            <span class="mono">chequeo_inicial.log</span>
+            <span class="panel__status"><span class="dot"></span>en curso</span>
+          </div>
+          <ol class="checks">
+            <li class="ok"><span class="mono">01</span>Contraseñas y doble factor<b>OK</b></li>
+            <li class="ok"><span class="mono">02</span>Router y red Wi-Fi<b>OK</b></li>
+            <li class="warn"><span class="mono">03</span>Copias de seguridad<b>revisar</b></li>
+            <li class="ok"><span class="mono">04</span>Actualizaciones del sistema<b>OK</b></li>
+            <li class="warn"><span class="mono">05</span>Concientización del equipo<b>revisar</b></li>
+            <li class="ok"><span class="mono">06</span>Sitio web y certificados<b>OK</b></li>
+          </ol>
+          <div class="panel__foot">
+            <div>
+              <span class="mono muted">nivel de protección</span>
+              <div class="meter" role="img" aria-label="Nivel de protección: 67 por ciento"><span style="width:67%"></span></div>
+            </div>
+            <a href="#contacto" class="link-arrow" data-contact data-branch="General" data-service="Chequeo de seguridad">Hacer mi chequeo</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="services" id="servicios">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow mono">// servicios</p>
+            <h2>Dos ramas, un mismo estándar de seguridad</h2>
+          </div>
+          <div class="switch" role="tablist" aria-label="Elegir rama de servicios">
+            <button role="tab" id="tab-hogar" aria-controls="hogar" aria-selected="true" data-tab="hogar">Rama Hogareña</button>
+            <button role="tab" id="tab-empresa" aria-controls="empresa" aria-selected="false" data-tab="empresa" tabindex="-1">Empresarial / Estatal</button>
+          </div>
+        </div>
+
+        <!-- RAMA HOGAR -->
+        <div class="branch" id="hogar" role="tabpanel" aria-labelledby="tab-hogar">
+          <p class="branch__intro">Para familias, profesionales independientes y emprendimientos que quieren que su tecnología funcione bien y sin sustos.</p>
+
+          <ul class="svc-list">
+            <li class="svc">
+              <span class="svc__num mono">H.01</span>
+              <div class="svc__body">
+                <h3>Páginas web personales y para emprendimientos</h3>
+                <p>Portafolios, tiendas pequeñas y sitios de presentación. Rápidos, adaptados al celular, con HTTPS y formularios protegidos contra spam.</p>
+              </div>
+              <button class="btn btn--line" data-contact data-branch="Hogar" data-service="Página web">Consultar</button>
+            </li>
+            <li class="svc">
+              <span class="svc__num mono">H.02</span>
+              <div class="svc__body">
+                <h3>Programas y automatizaciones a medida</h3>
+                <p>Herramientas simples que ahorran tiempo: planillas inteligentes, gestión de turnos, inventarios o tareas repetitivas automatizadas.</p>
+              </div>
+              <button class="btn btn--line" data-contact data-branch="Hogar" data-service="Programa a medida">Consultar</button>
+            </li>
+            <li class="svc">
+              <span class="svc__num mono">H.03</span>
+              <div class="svc__body">
+                <h3>Red y Wi-Fi seguras</h3>
+                <p>Configuración del router, red de invitados, cambio de claves de fábrica y control parental en todos los dispositivos de la casa.</p>
+              </div>
+              <button class="btn btn--line" data-contact data-branch="Hogar" data-service="Red y Wi-Fi seguras">Consultar</button>
+            </li>
+            <li class="svc">
+              <span class="svc__num mono">H.04</span>
+              <div class="svc__body">
+                <h3>Protección de cuentas y privacidad</h3>
+                <p>Doble factor, gestor de contraseñas, revisión de permisos en redes sociales y recuperación de cuentas comprometidas.</p>
+              </div>
+              <button class="btn btn--line" data-contact data-branch="Hogar" data-service="Protección de cuentas">Consultar</button>
+            </li>
+            <li class="svc">
+              <span class="svc__num mono">H.05</span>
+              <div class="svc__body">
+                <h3>Puesta a punto y limpieza de equipos</h3>
+                <p>Eliminación de malware, actualizaciones, optimización y armado de PC según tu uso y presupuesto.</p>
+              </div>
+              <button class="btn btn--line" data-contact data-branch="Hogar" data-service="Puesta a punto de equipos">Consultar</button>
+            </li>
+            <li class="svc">
+              <span class="svc__num mono">H.06</span>
+              <div class="svc__body">
+                <h3>Copias de seguridad de fotos y documentos</h3>
+                <p>Respaldos automáticos en la nube y en disco externo, con prueba de recuperación para que nada se pierda.</p>
+              </div>
+              <button class="btn btn--line" data-contact data-branch="Hogar" data-service="Copias de seguridad">Consultar</button>
+            </li>
+            <li class="svc">
+              <span class="svc__num mono">H.07</span>
+              <div class="svc__body">
+                <h3>Talleres de prevención de estafas digitales</h3>
+                <p>Encuentros breves para adultos mayores, chicos y familias: phishing, estafas por WhatsApp, compras seguras y uso responsable.</p>
+              </div>
+              <button class="btn btn--line" data-contact data-branch="Hogar" data-service="Taller de prevención de estafas">Consultar</button>
+            </li>
+          </ul>
+
+          <div class="plans">
+            <div class="plans__head">
+              <h3>Planes hogareños</h3>
+              <p>Abono mensual con soporte remoto y revisiones periódicas. Valores a medida según la cantidad de dispositivos.</p>
+            </div>
+            <div class="plans__grid">
+              <article class="plan">
+                <p class="plan__name mono">Esencial</p>
+                <p class="plan__desc">Para una persona o un hogar chico.</p>
+                <ul>
+                  <li>Hasta 3 dispositivos</li>
+                  <li>Soporte remoto en horario laboral</li>
+                  <li>Revisión de seguridad trimestral</li>
+                  <li>Copias de seguridad en la nube</li>
+                </ul>
+                <button class="btn btn--line btn--block" data-contact data-branch="Hogar" data-service="Plan Esencial">Quiero este plan</button>
+              </article>
+              <article class="plan plan--featured">
+                <p class="plan__badge mono">más elegido</p>
+                <p class="plan__name mono">Familia protegida</p>
+                <p class="plan__desc">Para toda la casa, chicos incluidos.</p>
+                <ul>
+                  <li>Hasta 8 dispositivos</li>
+                  <li>Soporte remoto prioritario</li>
+                  <li>Control parental y red de invitados</li>
+                  <li>Revisión mensual y taller familiar anual</li>
+                </ul>
+                <button class="btn btn--primary btn--block" data-contact data-branch="Hogar" data-service="Plan Familia protegida">Quiero este plan</button>
+              </article>
+              <article class="plan">
+                <p class="plan__name mono">Emprendedor</p>
+                <p class="plan__desc">Para quien trabaja desde casa.</p>
+                <ul>
+                  <li>Equipos de trabajo y del hogar</li>
+                  <li>Página web con mantenimiento</li>
+                  <li>Correo y dominio propios</li>
+                  <li>Visita técnica bimestral</li>
+                </ul>
+                <button class="btn btn--line btn--block" data-contact data-branch="Hogar" data-service="Plan Emprendedor">Quiero este plan</button>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- RAMA EMPRESA / ESTADO -->
+        <div class="branch" id="empresa" role="tabpanel" aria-labelledby="tab-empresa" hidden>
+          <p class="branch__intro">Para pymes, comercios, cooperativas, municipios y organismos públicos que necesitan ordenar su tecnología y gestionar el riesgo.</p>
+
+          <div class="ent">
+            <article class="ent__feature">
+              <span class="svc__num mono">E.01</span>
+              <h3>Políticas de seguridad de la información</h3>
+              <p>Redactamos e implementamos políticas, procedimientos y matrices de riesgo tomando como referencia ISO/IEC 27001, NIST CSF y la Ley 25.326 de Protección de Datos Personales. Documentos claros, aplicables y adaptados al tamaño de la organización.</p>
+              <ul class="tags">
+                <li>Uso aceptable</li><li>Control de accesos</li><li>Clasificación de datos</li><li>Respaldo</li><li>Teletrabajo</li>
+              </ul>
+              <button class="btn btn--primary" data-contact data-branch="Empresa / Estado" data-service="Políticas de seguridad">Solicitar propuesta</button>
+            </article>
+
+            <ul class="svc-list svc-list--compact">
+              <li class="svc">
+                <span class="svc__num mono">E.02</span>
+                <div class="svc__body">
+                  <h3>Capacitaciones y campañas de concientización</h3>
+                  <p>Programas anuales por perfil, simulacros de phishing controlados y métricas de avance para dirección.</p>
+                </div>
+                <button class="btn btn--line" data-contact data-branch="Empresa / Estado" data-service="Capacitación y concientización">Consultar</button>
+              </li>
+              <li class="svc">
+                <span class="svc__num mono">E.03</span>
+                <div class="svc__body">
+                  <h3>Sitios web institucionales</h3>
+                  <p>Portales accesibles, seguros y fáciles de actualizar, con roles de edición y respaldo automático.</p>
+                </div>
+                <button class="btn btn--line" data-contact data-branch="Empresa / Estado" data-service="Sitio web institucional">Consultar</button>
+              </li>
+              <li class="svc">
+                <span class="svc__num mono">E.04</span>
+                <div class="svc__body">
+                  <h3>Desarrollo de software a medida</h3>
+                  <p>Sistemas de gestión, trámites y tableros internos desarrollados con prácticas de código seguro.</p>
+                </div>
+                <button class="btn btn--line" data-contact data-branch="Empresa / Estado" data-service="Software a medida">Consultar</button>
+              </li>
+            </ul>
+          </div>
+
+          <ul class="svc-grid">
+            <li>
+              <span class="svc__num mono">E.05</span>
+              <h3>Evaluación de vulnerabilidades</h3>
+              <p>Relevamiento de activos, análisis de configuración y un informe priorizado con plan de corrección.</p>
+              <button class="link-arrow" data-contact data-branch="Empresa / Estado" data-service="Evaluación de vulnerabilidades">Consultar</button>
+            </li>
+            <li>
+              <span class="svc__num mono">E.06</span>
+              <h3>Respuesta a incidentes y continuidad</h3>
+              <p>Planes de respuesta, guías de actuación y planes de continuidad y recuperación ante desastres.</p>
+              <button class="link-arrow" data-contact data-branch="Empresa / Estado" data-service="Respuesta a incidentes y continuidad">Consultar</button>
+            </li>
+            <li>
+              <span class="svc__num mono">E.07</span>
+              <h3>Redes e infraestructura</h3>
+              <p>Diseño y segmentación de redes, Wi-Fi corporativo, fortalecimiento de servidores y puestos de trabajo.</p>
+              <button class="link-arrow" data-contact data-branch="Empresa / Estado" data-service="Redes e infraestructura">Consultar</button>
+            </li>
+            <li>
+              <span class="svc__num mono">E.08</span>
+              <h3>Identidades y accesos</h3>
+              <p>Altas, bajas y permisos ordenados en Microsoft 365, Google Workspace y directorios internos, con doble factor.</p>
+              <button class="link-arrow" data-contact data-branch="Empresa / Estado" data-service="Gestión de identidades y accesos">Consultar</button>
+            </li>
+            <li>
+              <span class="svc__num mono">E.09</span>
+              <h3>Respaldo y recuperación</h3>
+              <p>Estrategia 3-2-1, copias fuera de línea y pruebas de restauración periódicas frente a ransomware.</p>
+              <button class="link-arrow" data-contact data-branch="Empresa / Estado" data-service="Respaldo y recuperación">Consultar</button>
+            </li>
+            <li>
+              <span class="svc__num mono">E.10</span>
+              <h3>Asesoramiento en compras de TI</h3>
+              <p>Especificaciones técnicas para licitaciones y compras, evaluación de ofertas y criterios de seguridad.</p>
+              <button class="link-arrow" data-contact data-branch="Empresa / Estado" data-service="Asesoramiento en compras de TI">Consultar</button>
+            </li>
+            <li>
+              <span class="svc__num mono">E.11</span>
+              <h3>Monitoreo y mesa de ayuda</h3>
+              <p>Soporte L1 a L3, seguimiento de alertas y reportes mensuales de estado para la conducción.</p>
+              <button class="link-arrow" data-contact data-branch="Empresa / Estado" data-service="Monitoreo y mesa de ayuda">Consultar</button>
+            </li>
+            <li>
+              <span class="svc__num mono">E.12</span>
+              <h3>Cumplimiento y auditorías</h3>
+              <p>Preparación de evidencia, autoevaluaciones y acompañamiento ante auditorías internas o externas.</p>
+              <button class="link-arrow" data-contact data-branch="Empresa / Estado" data-service="Cumplimiento y auditorías">Consultar</button>
+            </li>
+          </ul>
+
+          <div class="maint">
+            <div>
+              <p class="eyebrow mono">// mantenimiento</p>
+              <h3>Cada propuesta incluye mantenimiento</h3>
+              <p>Un sitio, un sistema o una política se desactualizan. Por eso ofrecemos abonos con acuerdo de nivel de servicio: actualizaciones, revisión de políticas, refuerzo de capacitaciones y soporte con tiempos de respuesta pactados.</p>
+            </div>
+            <dl class="maint__stats">
+              <div><dt class="mono">revisión</dt><dd>Mensual o trimestral</dd></div>
+              <div><dt class="mono">soporte</dt><dd>Remoto y presencial</dd></div>
+              <div><dt class="mono">informe</dt><dd>Estado y riesgos</dd></div>
+            </dl>
+            <button class="btn btn--primary" data-contact data-branch="Empresa / Estado" data-service="Abono de mantenimiento">Cotizar mantenimiento</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÉTODO -->
+    <section class="method" id="metodo">
+      <div class="wrap">
+        <p class="eyebrow mono">// cómo trabajamos</p>
+        <h2>Del diagnóstico al mantenimiento</h2>
+        <ol class="steps">
+          <li><span class="mono">01</span><h3>Diagnóstico</h3><p>Conversamos, relevamos lo que tenés y detectamos riesgos y prioridades.</p></li>
+          <li><span class="mono">02</span><h3>Propuesta</h3><p>Plan por etapas, con alcance, plazos y costos claros antes de empezar.</p></li>
+          <li><span class="mono">03</span><h3>Implementación</h3><p>Construimos y configuramos con criterios de seguridad desde el primer día.</p></li>
+          <li><span class="mono">04</span><h3>Acompañamiento</h3><p>Capacitamos, documentamos y mantenemos todo actualizado.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+      <div class="wrap contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow mono">// contacto</p>
+          <h2>Contanos qué necesitás</h2>
+          <p>Respondemos cada consulta con una primera orientación sin cargo. Completá el formulario o elegí el canal que prefieras.</p>
+          <ul class="channels">
+            <li>
+              <span class="mono">correo</span>
+              <a href="#" data-mail data-subject="Consulta desde la web" class="js-email-text">parz1val93@proton.me</a>
+              <button class="copy" type="button" data-copy aria-label="Copiar correo">Copiar</button>
+            </li>
+            <li class="js-wa" hidden>
+              <span class="mono">whatsapp</span>
+              <a href="#" data-wa data-text="Hola, quiero hacer una consulta.">Enviar mensaje</a>
+            </li>
+            <li>
+              <span class="mono">linkedin</span>
+              <a href="https://www.linkedin.com/in/gmbigrevich/" target="_blank" rel="noopener">/in/gmbigrevich</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="contactForm" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Nombre</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="f-email">Correo electrónico</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required />
+            </div>
+          </div>
+          <fieldset class="field">
+            <legend>Tipo de cliente</legend>
+            <div class="chips">
+              <label><input type="radio" name="branch" value="Hogar" checked /><span>Hogar</span></label>
+              <label><input type="radio" name="branch" value="Empresa / Estado" /><span>Empresa / Estado</span></label>
+              <label><input type="radio" name="branch" value="General" /><span>No estoy seguro</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="f-service">Servicio de interés</label>
+            <select id="f-service" name="service"></select>
+          </div>
+          <div class="field">
+            <label for="f-msg">Mensaje</label>
+            <textarea id="f-msg" name="message" rows="4" placeholder="Contanos brevemente tu situación o lo que querés lograr." required></textarea>
+          </div>
+          <div class="form__actions">
+            <button type="submit" class="btn btn--primary" data-send="mail">Enviar por correo</button>
+            <button type="button" class="btn btn--ghost js-wa" data-send="wa" hidden>Enviar por WhatsApp</button>
+          </div>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <p><strong>Bastión</strong> · Soluciones informáticas con foco en seguridad · Argentina</p>
+      <nav aria-label="Pie de página">
+        <a href="#hogar" data-branch-link="hogar">Hogar</a>
+        <a href="#empresa" data-branch-link="empresa">Empresa y Estado</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#top">Volver arriba</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
