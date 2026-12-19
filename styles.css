@@ -89,7 +89,7 @@ button { font: inherit; cursor: pointer; }
 .header { position: sticky; top: 0; z-index: 50; background: rgba(244, 246, 247, 0.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid transparent; transition: border-color .3s var(--ease); }
 .header.is-scrolled { border-bottom-color: var(--line); }
 .header__row { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: var(--space-6); }
-.brand { display: flex; align-items: center; gap: var(--space-3); text-decoration: none; }
+.brand { display: flex; align-items: center; gap: var(--space-2); text-decoration: none; }
 .brand__mark { width: 22px; height: 22px; border: 2px solid var(--ink); border-radius: 4px; position: relative; flex: none; }
 .brand__mark::after { content: ''; position: absolute; inset: 4px; background: var(--accent); border-radius: 1px; }
 .brand__name { font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; letter-spacing: -.01em; }
@@ -292,10 +292,8 @@ button { font: inherit; cursor: pointer; }
 .panel__foot .mono { white-space: nowrap; }
 
 /* Logotipo */
-.brand__logo { width: 40px; height: 40px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px rgba(13,27,36,.08); }
+.brand__logo { width: 1.15em; height: 1.15em; font-size: 1.35rem; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px rgba(13,27,36,.08); }
 .hero__visual { position: relative; display: grid; justify-items: center; }
-.hero__emblem { width: min(78%, 340px); height: auto; aspect-ratio: 1; border-radius: 50%; box-shadow: 0 30px 60px -30px rgba(10,116,88,.55), 0 0 0 1px rgba(13,27,36,.06); }
-.hero__visual .panel { width: 100%; margin-top: calc(-1 * clamp(var(--space-16), 9vw, var(--space-24))); position: relative; }
-.footer__brand { display: flex; align-items: center; gap: var(--space-3); }
-.footer__brand img { border-radius: 50%; flex: none; }
-@media (max-width: 860px) { .hero__emblem { width: min(64%, 260px); } }
+.hero__visual .panel { width: 100%; }
+.footer__brand { display: flex; align-items: flex-start; gap: var(--space-2); line-height: 1.5; }
+.footer__brand img { width: 1.2em; height: 1.2em; margin-top: .15em; border-radius: 50%; flex: none; }
