@@ -5,7 +5,7 @@
 const CONFIG = {
   EMAIL: 'parz1val93@proton.me',
   WHATSAPP: '',
-  BRAND: 'Bastión'
+  BRAND: 'Athena'
 };
 
 const SERVICES = {

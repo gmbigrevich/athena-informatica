@@ -1,4 +1,4 @@
-# Bastión · Soluciones informáticas
+# Athena · Soluciones informáticas
 
 Landing page estática (HTML, CSS y JavaScript sin dependencias) publicada con GitHub Pages.
 
