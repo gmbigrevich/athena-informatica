@@ -9,7 +9,10 @@
   <meta property="og:description" content="Web, software, soporte y seguridad de la información para hogares, empresas y organismos públicos." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#f4f6f7" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="img/favicon-64.png" type="image/png" sizes="64x64" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+  <meta property="og:image" content="https://gmbigrevich.github.io/athena-informatica/img/og-athena.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,7 +26,7 @@
   <header class="header" id="top">
     <div class="wrap header__row">
       <a class="brand" href="#top" aria-label="Athena, ir al inicio">
-        <span class="brand__mark" aria-hidden="true"></span>
+        <img class="brand__logo" src="img/athena-logo-96.webp" width="40" height="40" alt="" />
         <span class="brand__name">Athena</span>
         <span class="brand__tag">soluciones informáticas</span>
       </a>
@@ -58,6 +61,8 @@
           </ul>
         </div>
 
+        <div class="hero__visual">
+          <img class="hero__emblem" src="img/athena-logo-512.webp" width="360" height="360" alt="Logotipo de Athena: emblema circular con circuitos y código binario" fetchpriority="high" />
         <aside class="panel" aria-label="Ejemplo de verificación de seguridad">
           <div class="panel__head">
             <span class="mono">chequeo_inicial.log</span>
@@ -79,6 +84,7 @@
             <a href="#contacto" class="link-arrow" data-contact data-branch="General" data-service="Chequeo de seguridad">Hacer mi chequeo</a>
           </div>
         </aside>
+        </div>
       </div>
     </section>
 
@@ -391,7 +397,7 @@
 
   <footer class="footer">
     <div class="wrap footer__row">
-      <p><strong>Athena</strong> · Soluciones informáticas con foco en seguridad · Argentina</p>
+      <p class="footer__brand"><img src="img/athena-logo-96.webp" width="28" height="28" alt="" /><span><strong>Athena</strong> · Soluciones informáticas con foco en seguridad · Argentina</span></p>
       <nav aria-label="Pie de página">
         <a href="#hogar" data-branch-link="hogar">Hogar</a>
         <a href="#empresa" data-branch-link="empresa">Empresa y Estado</a>
